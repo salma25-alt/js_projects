@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<div class="quiz-section">
+
+    <div class="quiz">
+        <h2 id="question">Question</h2>
+
+        <div class="options">
+            <input type="radio" name="ans" id="a" class="answer">
+            <label for="a" id="option1">Option A</label>
+
+            <input type="radio" name="ans" id="b" class="answer">
+            <label for="b" id="option2">Option B</label>
+
+            <input type="radio" name="ans" id="c" class="answer">
+            <label for="c" id="option3">Option C</label>
+
+            <input type="radio" name="ans" id="d" class="answer">
+            <label for="d" id="option4">Option D</label>
+        </div>
+
+        <button id="submit">Submit</button>
+    </div>
+
+    <div class="result hidden" id="resultBox">
+        <h2 id="resultText"></h2>
+        <button id="restart">Restart Quiz</button>
+    </div>
+
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
